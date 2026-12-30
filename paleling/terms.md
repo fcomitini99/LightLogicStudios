@@ -1,8 +1,8 @@
-# Terms of Service for Arvo
+# Terms of Service for Paleling
 
 **Light Logic Studios · Updated 30 December 2026**
 
-These terms cover your use of the game Arvo. Light Logic Studios grants you a personal licence to install and play it. Please do not redistribute the game or sell access to it without permission, except where the law allows it. You may share pictures and videos of your own play.
+These terms cover your use of the game Paleling: A Tale of a River. Light Logic Studios grants you a personal licence to install and play it. Please do not redistribute the game or sell access to it without permission, except where the law allows it. You may share pictures and videos of your own play.
 
 ## The free game and the whole journey
 

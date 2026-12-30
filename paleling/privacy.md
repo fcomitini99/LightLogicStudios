@@ -1,8 +1,8 @@
-# Privacy Policy for Arvo
+# Privacy Policy for Paleling
 
 **Light Logic Studios · Updated 30 December 2026**
 
-This policy covers the game Arvo, including the Android app `io.github.fcomitini99.arvo`. In short: there is no account, no advertising and no tracking, and your journey stays on your device.
+This policy covers the game Paleling: A Tale of a River, including the Android app `io.github.fcomitini99.paleling`. In short: there is no account, no advertising and no tracking, and your journey stays on your device.
 
 ## What the game keeps on your device
 

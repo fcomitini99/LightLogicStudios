@@ -1,4 +1,4 @@
-# Delete your data in Arvo
+# Delete your data in Paleling
 
 **Light Logic Studios**
 
