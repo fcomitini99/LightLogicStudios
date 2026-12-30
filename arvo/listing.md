@@ -1,6 +1,6 @@
 # Store listing
 
-**Title** Arvo: The Unpainted
+**Title** Arvo (working title, the final name is not chosen yet)
 
 **Short description**
 
